@@ -1,0 +1,50 @@
+:root{--navy:#1F3147;--biru:#3A6491;--abu:#5D6B7C;--garis:#D5DCE5;--latar:#EEF1F5;--putih:#fff;--tinta:#18222F}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font:15px/1.6 "Plus Jakarta Sans",Inter,system-ui,sans-serif;background:var(--latar);color:var(--tinta)}
+a{color:var(--biru)}
+:focus-visible{outline:3px solid #E0A100;outline-offset:2px}
+.skip{position:absolute;left:-999px}.skip:focus{left:8px;top:8px;background:var(--putih);padding:8px;z-index:9}
+.pita{background:var(--navy);color:#fff;text-align:center;font-size:12.5px;padding:6px 16px}
+header{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:12px max(16px,calc(50vw - 540px));background:var(--putih);border-bottom:1px solid var(--garis)}
+.logo{display:flex;gap:10px;align-items:center;font-weight:800;text-decoration:none;color:var(--navy);font-size:17px}
+.logo span{width:28px;height:28px;background:linear-gradient(135deg,var(--navy) 50%,#8FA9C6 50%);border-radius:8px 2px}
+nav{display:flex;flex-wrap:wrap;gap:4px;align-items:center}
+nav a{text-decoration:none;color:var(--abu);font-weight:600;padding:10px}
+main{max-width:1112px;margin:0 auto;padding:24px 16px 48px;outline:0}
+h1{font-size:clamp(1.8rem,5vw,3rem);line-height:1.15;letter-spacing:-.02em;color:var(--navy)}
+h2{font-size:1.25rem;margin:28px 0 12px;color:var(--navy)}
+.card h2:first-child{margin-top:0}
+.m{color:var(--abu)}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:8px;border:1.5px solid var(--navy);background:var(--navy);color:#fff;font:600 14px inherit;font-family:inherit;text-decoration:none;cursor:pointer}
+nav a.btn{color:#fff}
+.btn.g{background:transparent;color:var(--navy)}
+.card{background:var(--putih);border:1px solid var(--garis);border-radius:12px;padding:20px;overflow-wrap:anywhere}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
+.aksi{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:20px}
+.tangga{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;align-items:end;margin-top:28px}
+.tangga a{display:flex;flex-direction:column;justify-content:flex-end;background:var(--biru);color:#fff;text-decoration:none;border-radius:10px 10px 0 0;padding:10px;min-height:calc(76px + var(--i)*26px);transition:filter .2s}
+.tangga a:nth-child(odd){background:var(--navy)}
+.tangga a:hover{filter:brightness(1.25)}
+.tangga b{font-size:1.3rem}.tangga small{font-size:12px}
+@media(max-width:640px){.tangga{grid-template-columns:repeat(3,1fr)}.tangga a{min-height:80px;border-radius:10px}}
+label{display:block;font-weight:600;font-size:13px}
+input,select,textarea{display:block;width:100%;min-height:44px;margin-top:4px;padding:8px 12px;border:1.5px solid #B9C4D2;border-radius:8px;background:#fff;font:15px inherit;font-family:inherit;color:var(--tinta)}
+input[type=checkbox],input[type=radio]{display:inline;width:auto;min-height:0;margin:0 8px 0 0}
+.opsi{font-weight:400;font-size:15px;padding:8px 0}
+.langkah{display:flex;gap:6px;margin-bottom:18px;list-style:none}
+.langkah li{flex:1;border-top:4px solid var(--garis);padding-top:6px;font-size:12px;font-weight:600;color:var(--abu)}
+.langkah li.on{border-color:var(--biru);color:var(--tinta)}
+dl div{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--latar)}
+dd{text-align:right;font-weight:600}
+.tag{display:inline-block;border-radius:99px;padding:2px 10px;font-size:12px;font-weight:800;background:#FFF0C2;color:#6E5000}
+.tag.diterima,.tag.terverifikasi{background:#DBF0E4;color:#0F5B38}
+.tag.ditolak,.tag.perlu_perbaikan{background:#FBE1DD;color:#96260F}
+.angka{font-size:2rem;font-weight:800;color:var(--navy)}
+.tabel{overflow-x:auto}
+table{width:100%;border-collapse:collapse;white-space:nowrap}
+th,td{text-align:left;padding:10px 8px;border-bottom:1px solid var(--latar)}
+#toast{position:fixed;left:16px;right:16px;bottom:16px;max-width:520px;margin:auto;background:#96260F;color:#fff;padding:14px 16px;border-radius:10px;font-weight:600}
+footer{text-align:center;color:var(--abu);font-size:13px;padding:20px 16px}
+@media print{header,footer,.pita,.aksi,#toast{display:none}body{background:#fff}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+h1+p{margin-top:12px}
